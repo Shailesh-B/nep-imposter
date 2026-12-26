@@ -1,0 +1,18 @@
+{
+  "name": "Ko Ho Impostor? — Nepali Party Game",
+  "short_name": "Impostor NP",
+  "description": "Easy Nepali & Desi variant of the Impostor social deduction party game.",
+  "start_url": "/impostor/",
+  "display": "standalone",
+  "background_color": "#0B0F14",
+  "theme_color": "#0B0F14",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/impostor/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
